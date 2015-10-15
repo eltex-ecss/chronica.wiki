@@ -1,3 +1,4 @@
+```erlang
 {chronica, [
     Active,
     Rules,
@@ -100,7 +101,8 @@ FormatString = string(),
     %Message - сообщение переданное пользователем
     %MessageLine - строка сообщения переданного пользователем
 
-    При использовании %MessageLine будет добавлен перенос после %MessageLine, а в случае %Message нет
+    При использовании %MessageLine будет добавлен перенос после %MessageLine, 
+а в случае %Message нет
     Макросы %Message и %MessageLine нельзя использовать вместе и дважды за вызов.
     пример:
     "%Ml %D %H:%Mi:%S:%Ms %Pid %Module:%Line %P: %Message\n"
@@ -233,3 +235,4 @@ BackendModules = [{BackendName, BackendModuleName}]
 
 Detail_info = {detail_info, true | false}
     Включение и выключение информации о загрузки кешированных модулей
+```
