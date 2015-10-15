@@ -13,8 +13,7 @@
         ]},
         {formats,[
                 {short, "%H:%Mi:%S.%Ms [%Priority] %Message\n"},
-                {default, "%Y-%M-%D %H:%Mi:%S.%Ms %PRIORITY
-             %Pid[%Module:%Function:%Line]: %Message\n"}
+                {default, "%Y-%M-%D %H:%Mi:%S.%Ms %PRIORITY %Pid[%Module:%Function:%Line]: %Message\n"}
         ]},
         {active, true},
         {rotate_at_start, false},
